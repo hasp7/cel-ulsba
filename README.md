@@ -38,7 +38,7 @@ A imagem é a que veio com os documentos da operação; não se recorta nem se r
 | `shared/` | `cel-base.css` (identidade dos decks), `landing.css`, logótipo CeL, `ulsba-sup.png` |
 | `recursos/` | Materiais de apoio que não dependem de edição |
 | `aula-1/` | Apresentação de Curso (bloco 1 da sessão 1), adaptado do 1.1 do `cel-genai-med`; serve as duas edições via `?ed=` |
-| `recursos/timeline-chatbots/` | A evolução dos chatbots, trimestre a trimestre. **Os dados (`ITEMS`) são iguais aos do `hasp7/cel-genai-med`**: atualizar os dois juntos (última atualização: até 2026-Q4, a 2026-11-03) |
+| `recursos/timeline-chatbots/` | A evolução dos chatbots, trimestre a trimestre. **Os dados (`ITEMS`) são iguais aos do `hasp7/cel-genai-med`**: atualizar os dois juntos (última atualização: até 2026-Q4, a 2026-12-09) |
 | `versions/` | Snapshots congelados por edição |
 
 ## O hub

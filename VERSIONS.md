@@ -26,6 +26,12 @@ as versões dos decks de medicina e enfermagem estão descritas no `VERSIONS.md`
 
 ## Outros ficheiros
 
+### 2026-12-09
+- `recursos/timeline-chatbots/`: atualizada a 9 de dezembro (104 entradas, 37 com fonte oficial),
+  de novo com dados iguais aos do `cel-genai-med`. Entram as 15 entradas de 14/11 que só lá estavam
+  e sete novas: GPT-6.2 Astra e Sol, Gemini 4 Live, Nano Banana 3, MedGemma 2, Qwen4-35B-A3B,
+  Muse Wonder e o Muse na UE. O filtro «Llama» passa a «Meta», com tipo misto.
+
 ### 2026-11-03
 - `recursos/timeline-chatbots/`: atualizada até 2026-Q4 (83 entradas, 19 com fonte oficial),
   com dados iguais aos do `cel-genai-med` (hasp7/cel-ulsba#6).
